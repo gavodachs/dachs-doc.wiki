@@ -1,0 +1,86 @@
+The structure of an RD
+======================
+
+A Resource Descriptor(RD) is composed by four main blocks:
+
+meta_
+  a set of elements describing what's in the resource.
+
+table_
+  defines the columns to store data in the database.
+
+data_
+  reads data sources and ingests into the database.
+
+service_
+  defines clients' interfaces to access the data.
+
+Inside the RD, they layout roughly like below:
+
+```
+<resource schema="theSchema">
+
+    <!-- Define the high-level information describing the resource -->
+    <meta name="someField">...</meta>
+    <meta name="otherField">...</meta>
+    ...
+    <meta name="...">...</meta>
+
+    <!-- Define the structure of the internal table -->
+    <table id="whatTable">
+            ...
+    </table>
+
+    <!-- Define how data get ingested and mapped to table -->
+    <data id="whichData>
+            ...
+    </data>
+
+    <!-- Define the interfaces to access the exposed table/data -->
+    <service id="someService">
+            ...
+    </service>
+
+</resource>
+```
+
+meta
+````
+The `meta` elements -- (hierarchically) placed right below the `resource` element -- are meant to describe
+the Resource; its contents and purposes. Such metadata are used by IVOA services (e.g, registries) as well as
+user/client interface, to expose or search for contents.
+
+The resource's metadata [#meta]_ elements should be meaningfully filled, so your resource to be as useful and reachable as possible.
+
+* title
+* ShortName
+* CreatorName
+* Version
+* Subjects
+* Description
+* Source
+* ReferenceURL
+* Facility
+* Instrument
+* Coverage
+* Copyright
+* Service
+
+.. [#meta] http://docs.g-vo.org/DaCHS/data_checklist.html
+
+
+table
+`````
+
+  ble
+
+data
+````
+
+  bli
+
+service
+```````
+
+  blo
+
