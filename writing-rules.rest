@@ -5,9 +5,13 @@ This pages are written in reStructuredText(rst). Since it is a very flexible for
 to keep consistency throughout the documents.
 
 sections
-    titles,subtitles,... follow the following hierarchy:
+    titles, subtitles, ... follow the following hierarchy:
 
     * (H1) ===
     * (H2) ---
     * (H3) ```
     * (H4) ...
+
+bullets
+    * first level: '*'
+    * second level: '-'
