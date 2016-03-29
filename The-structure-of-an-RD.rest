@@ -50,23 +50,28 @@ The `meta` elements -- (hierarchically) placed right below the `resource` elemen
 the Resource; its contents and purposes. Such metadata are used by IVOA services (e.g, registries) as well as
 user/client interface, to expose or search for contents.
 
-The resource's metadata [#meta]_ elements should be meaningfully filled, so your resource to be as useful and reachable as possible.
+The resource's metadata [#meta]_ elements should be filled with meaningful data, for your resource to be as useful and reachable as possible for users.
 
 * title
-* ShortName
-* CreatorName
+* shortName
+* creatorDate
+* creator.name
 * Version
-* Subjects
+* subject
 * Description
-* Source
-* ReferenceURL
-* Facility
+* source
+* referenceURL
+* facility
 * Instrument
-* Coverage
-* Copyright
+* coverage
+* copyright
 * Service
+* dataUpdated
+* type
+* utype
+* identifier
 
-.. [#meta] http://docs.g-vo.org/DaCHS/data_checklist.html
+.. [#meta] Further details on Resource's metadata can be seen in a `summary list <http://docs.g-vo.org/DaCHS/data_checklist.html>`_ provided by DaCHS as well as its `RMI-metadata <http://docs.g-vo.org/DaCHS/ref.html#metadata>`_ documentation section. 
 
 
 table
