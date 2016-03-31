@@ -52,29 +52,31 @@ user/client interface, to expose or search for contents.
 
 The resource's metadata [#meta]_ elements should be filled with meaningful data, for your resource to be as useful and reachable as possible for users.
 
-============
-keyword
-============
+============  ==============================================================================================
+keyword       description
+============  ==============================================================================================
 title         A short phrase (preferably less than 6 words) giving people an idea what the service is about.
 shortName     This should be an abbreviation of less than 16 characters. 
 creatorDate   like this: 2007-10-04T12:00:00Z
 creator.name  this should be the name of the "author" of the data set.
-Version       If you think you will make "data releases", giving a version is a good idea.
-subject       these should be taken from the `IVOA Vocabulary Explorer <http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/AAkeys/AAkeys.html>`_.
-description   This should be at most something like an abstract; a few lines would be optimal here.
-source        Some paper describing what you did to arrive at your data; a bibcode here is enough.
-referenceURL  
-facility
-Instrument
-coverage
-copyright
-Service
-dataUpdated
-type
-utype
-identifier
+version       **If** you think you will make "data releases", giving a version is a good idea.
+subject       these should be taken from the `IVOA Vocabulary Explorer`_.
+description   this should be at most something like an abstract; a few lines would be optimal here.
+source        some paper describing what you did to arrive at your data; a bibcode here is enough.
+referenceURL  a link, so you can give a title for presentation purposes. 
+facility      the observatory or facility where the data was obtained.
+instrument    can be a specific instrument name or generic instrument type.
+coverage      a "waveband", and possibly a specification of the spatio-temporal extent of the observations.
+copyright     free text copyright notice.
+service       specific metadata (for SIA, SCS, etc.) -- see the documentation of the respective cores.
+type          it's optional. See [#footnote]_ for the available options.
+============  ==============================================================================================
 
 .. [#meta] Further details on Resource's metadata can be seen in a `summary list <http://docs.g-vo.org/DaCHS/data_checklist.html>`_ provided by DaCHS as well as its `RMI-metadata <http://docs.g-vo.org/DaCHS/ref.html#metadata>`_ documentation section. 
+
+.. _IVOA Vocabulary Explorer: http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/AAkeys/AAkeys.html
+
+.. [#footnote] one of Other, Archive, Bibliography, Catalog, Journal, Library, Simulation, Survey, Transformation, Education, Outreach, EPOResource, Animation, Artwork, Background, BasicData, Historical, Photographic, Press, Organisation, Project, Registry.
 
 
 table
