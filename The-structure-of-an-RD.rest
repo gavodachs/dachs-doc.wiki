@@ -46,7 +46,7 @@ Inside the RD, they layout roughly like below:
 
 meta
 ````
-The `meta` elements -- (hierarchically) placed right below the `resource` element -- are meant to describe
+The ``meta`` elements -- (hierarchically) placed right below the ``resource`` element -- are meant to describe
 the Resource; its contents and purposes. Such metadata are used by IVOA services (e.g, registries) as well as
 user/client interface, to expose or search for contents.
 
@@ -73,7 +73,7 @@ creator.name  this should be the name of the "author" of the data set.
 copyright     free text copyright notice.
 ============  ==============================================================================================
 
-The complete list of `meta` data keywords can be seen at `??? <resource_meta_list>`_.
+The complete list of ``meta`` data keywords can be seen at `??? <resource_meta_list>`_.
 
 
 .. [#meta] Further details on Resource's metadata can be seen in a `summary list <http://docs.g-vo.org/DaCHS/data_checklist.html>`_ provided by DaCHS as well as its `RMI-metadata <http://docs.g-vo.org/DaCHS/ref.html#metadata>`_ documentation section. 
@@ -86,7 +86,7 @@ The complete list of `meta` data keywords can be seen at `??? <resource_meta_lis
 table
 `````
 
-At least one `table` element should exist. `table` defines the properties of the (internal) database table(s), like `name`, `index`, `primary` key columns.
+At least one ``table`` element should exist. ``table`` defines the properties of the (internal) database table(s), like ``name``, ``index``, ``primary`` key columns.
 
 bla
 
