@@ -88,7 +88,27 @@ table
 
 At least one ``table`` element should exist. ``table`` defines the properties of the (internal) database table(s), like ``name``, ``index``, ``primary`` key columns.
 
-bla
+The following child elements can/should be defined:
+
+===========  ======================================
+keyword      description
+===========  ======================================
+onDisk       whether table is in stored in database(True) or in memory(**False**)
+adql         whether table is queryabl through ADQL(True) or not (**False**)
+--           --
+column       defines a column; properties like name, type, null-value.
+indices      name(s) of the column(s) to be used as index. An index is built for often searched columns, this is no more than an optimized view of such columns for querying the table.
+mixin
+--
+primary
+foreignKeys
+--
+dupePolicy
+forceUnique
+original
+meta
+===========
+
 
 data
 ````
