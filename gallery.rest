@@ -1,5 +1,5 @@
-Title
-=====
+Gallery of examples
+===================
 
 Web Interface
 -------------
