@@ -63,7 +63,8 @@ referenceURL  a link, so you can give a title for presentation purposes.
 subject       these should be taken from the `IVOA Vocabulary Explorer`_.
 facility      the observatory or facility where the data was obtained.
 instrument    can be a specific instrument name or generic instrument type.
-coverage      a "waveband", and possibly a specification of the spatio-temporal extent of the observations.
+*coverage*    a "waveband", and possibly a specification of the spatio-temporal extent of the observations.
+contentLevel  *???*
 type          it's optional. See [#footnote]_ for the available options.
 service       specific metadata (for SIA, SCS, etc.) -- see the documentation of the respective cores.
 creationDate  like this: 2007-10-04T12:00:00Z
@@ -72,17 +73,22 @@ creator.name  this should be the name of the "author" of the data set.
 copyright     free text copyright notice.
 ============  ==============================================================================================
 
+The complete list of `meta` data keywords can be seen at `??? <resource_meta_list>`_.
+
+
 .. [#meta] Further details on Resource's metadata can be seen in a `summary list <http://docs.g-vo.org/DaCHS/data_checklist.html>`_ provided by DaCHS as well as its `RMI-metadata <http://docs.g-vo.org/DaCHS/ref.html#metadata>`_ documentation section. 
 
 .. _IVOA Vocabulary Explorer: http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/AAkeys/AAkeys.html
 
-.. [#footnote] one of Other, Archive, Bibliography, Catalog, Journal, Library, Simulation, Survey, Transformation, Education, Outreach, EPOResource, Animation, Artwork, Background, BasicData, Historical, Photographic, Press, Organisation, Project, Registry.
+.. [#footnote] One of *Other, Archive, Bibliography, Catalog, Journal, Library, Simulation, Survey, Transformation, Education, Outreach, EPOResource, Animation, Artwork, Background, BasicData, Historical, Photographic, Press, Organisation, Project, Registry*.
 
 
 table
 `````
 
-  ble
+At least one `table` element should exist. `table` defines the properties of the (internal) database table(s), like `name`, `index`, `primary` key columns.
+
+bla
 
 data
 ````
