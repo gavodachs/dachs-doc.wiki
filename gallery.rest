@@ -1,0 +1,22 @@
+Title
+=====
+
+Web Interface
+-------------
+
+* radio buttons
+* combobox
+* (spectra) previews
+
+Services
+--------
+
+* SSA
+* SCS
+
+
+Internals
+---------
+
+* inheritance
+* pre-processing
