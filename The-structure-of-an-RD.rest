@@ -33,9 +33,15 @@ Inside the RD, they layout roughly like below:
 
     <!-- Define how data get ingested and mapped to table -->
     <data id="whichData>
-            <source/>
+            <sources>
+                  ...
+            </sources>
+
             <grammar/>
-            <make/>
+
+            <make>
+                  ...
+            </make>
             ...
     </data>
 
@@ -153,8 +159,19 @@ make_     Specifies how tables related to this data descriptor should be built.
 
 .. [#grammars] One of *keyValueGrammar, cdfHeaderGrammar, directGrammar, dictlistGrammar, freeREGrammar, voTableGrammar, customGrammar, rowsetGrammar, fitsTableGrammar, csvGrammar, nullGrammar, fitsProdGrammar, contextGrammar, columnGrammar, embeddedGrammar, binaryGrammar, pdsGrammar, reGrammar, mySQLDumpGrammar*.
 
+
 service
 -------
+A ``service`` is a combination of a *core* and one or more *renderers*.
+Services can be published, and they carry the metadata published into the VO.
 
-  blo
+core
+  It's the engine that get and prepare the (stored) data to the available service(s).
 
+===========  ========================================================================
+keyword      description
+===========  ========================================================================
+allowed      Comma-separated list of renderer names. See [#services]_ for options.
+outputTable  Output fields for this service.
+meta         A piece of meta information.
+===========  ========================================================================
