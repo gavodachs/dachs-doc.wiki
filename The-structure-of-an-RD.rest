@@ -146,12 +146,13 @@ data
 ``data`` element describes how data should be read into database, to build up the defined ``table``(s).
 For such ingestion we will define three (child) elements here inside:
 
-========  ===
-keyword   description
-========  ===
-sources_  Specifies the source location for data. Can be a filename or path-patterns.
-grammar   Specifies how to read the source; matches different data formats. See [#grammars]_ for options.
-make_     Specifies how tables related to this data descriptor should be built.
+===========  ===================================================================================================
+keyword      description
+===========  ===================================================================================================
+sources_     Specifies the source location for data. Can be a filename or path-patterns.
+grammar      Specifies how to read the source; matches different data formats. See [#grammars]_ for options.
+make_        Specifies how tables related to this data descriptor should be built.
+===========  ===================================================================================================
 
 .. _sources: http://docs.g-vo.org/DaCHS/ref.html#element-sources
 
@@ -165,13 +166,17 @@ service
 A ``service`` is a combination of a *core* and one or more *renderers*.
 Services can be published, and they carry the metadata published into the VO.
 
-core
-  It's the engine that get and prepare the (stored) data to the available service(s).
+cores
+  Are the engines that get and prepare the (stored) data to the available service(s).
 
-===========  ========================================================================
+renderers
+  Are the interfaces provided to user/clients to access the data.
+
+
+===========  ===================================================================================================
 keyword      description
-===========  ========================================================================
+===========  ===================================================================================================
 allowed      Comma-separated list of renderer names. See [#services]_ for options.
 outputTable  Output fields for this service.
 meta         A piece of meta information.
-===========  ========================================================================
+===========  ===================================================================================================
