@@ -167,7 +167,7 @@ A ``service`` is a combination of a *core* and one or more *renderers*.
 Services can be published, and they carry the metadata published into the VO.
 
 cores
-  Are the engines that get and prepare the (stored) data to the available service(s).
+  Are the engines that get and prepare the (stored) data to the available service(s). See cores_ below for the options available.
 
 renderers
   Are the interfaces provided to user/clients to access the data.
@@ -180,5 +180,21 @@ allowed      Comma-separated list of renderer names. See [#services]_ for option
 outputTable  Output fields for this service.
 meta         A piece of meta information.
 ===========  ===================================================================================================
+
+
+cores
+`````
+Here goes a list of some -- most common, straightforward -- cores. You can see the whole list of cores available at `DaCHS documentation <http://docs.g-vo.org/DaCHS/ref.html#cores-available>`_.
+
+* adqlCore
+* datalinkCore
+* dbCore
+* sdmCore
+* siapCutoutCore
+* ssapCore
+
+* dataFormatter
+* dataFunction
+* descriptorGenerator
 
 .. [#services] One of 
