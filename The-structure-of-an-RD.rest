@@ -104,10 +104,15 @@ forceUnique  Whether(True) or not(**False**) to enforce dupe policy for primary 
 meta         A piece of meta information.
 ===========  ===================================================================================================
 
-.. [#index] An index is built for oftenly searched columns, this is no more than an optimized view of such columns for querying the table.
+.. [#index] The *index* is an (internal) structure built to optimize table queries. Use the columns the table (objects) should be queried for.
 
-.. [#dupepolicy] One of *drop, check, overwrite, dropOld*; defaults to '*check*'
+.. [#dupepolicy] One of *drop, check, overwrite, dropOld*; defaults to '*check*'.
 
+.. _column: http://docs.g-vo.org/DaCHS/ref.html#element-column
+
+.. _foreignKey: http://docs.g-vo.org/DaCHS/ref.html#element-foreignkey
+
+.. _mixin: http://docs.g-vo.org/DaCHS/ref.html#mixins
 
 mixins_
 ```````
@@ -125,7 +130,6 @@ mixins_
 * //slap#basic
 * //epntap#table
 
-.. _mixin: http://docs.g-vo.org/DaCHS/ref.html#mixins
 
 data
 ````
