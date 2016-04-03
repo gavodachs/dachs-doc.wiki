@@ -194,7 +194,7 @@ renderers
 ===========  ===================================================================================================
 keyword      description
 ===========  ===================================================================================================
-allowed      Comma-separated list of renderer names. See [#services]_ for options.
+allowed      Comma-separated list of renderer names. See renderers_ for some options.
 outputTable  Output fields for this service.
 meta         A piece of meta information.
 ===========  ===================================================================================================
@@ -239,4 +239,25 @@ Here goes a list of some -- most common -- cores. You can see the whole list of 
   A procedure application that generates metadata for datalink services.
 
 
-.. [#services] One of 
+renderers
+`````````
+`form <http://docs.g-vo.org/DaCHS/ref.html#id440>`_
+  The "normal" renderer within DaCHS for web-facing services.
+
+`scs.xml <http://docs.g-vo.org/DaCHS/ref.html#id449>`_
+  A renderer for the Simple Cone Search protocol.
+
+`ssap.xml <http://docs.g-vo.org/DaCHS/ref.html#id454>`_
+  A renderer for the simple spectral access protocol.
+
+`siap.xml <http://docs.g-vo.org/DaCHS/ref.html#id450>`_
+  A renderer for a the Simple Image Access Protocol.
+
+`siap2.xml <http://docs.g-vo.org/DaCHS/ref.html#id451>`_
+  A renderer for SIAPv2.
+
+`static <http://docs.g-vo.org/DaCHS/ref.html#id455>`_
+  A renderer that just hands through files.
+
+`tap <http://docs.g-vo.org/DaCHS/ref.html#id459>`_
+  A renderer speaking all of TAP (including sync, async, and VOSI).
