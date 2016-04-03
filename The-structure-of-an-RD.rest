@@ -26,10 +26,12 @@ Inside the RD, they layout roughly like below:
     ...
     <meta name="...">...</meta>
 
+
     <!-- Define the structure of the internal table -->
     <table id="whatTable">
             ...
     </table>
+
 
     <!-- Define how data get ingested and mapped to table -->
     <data id="whichData>
@@ -37,7 +39,7 @@ Inside the RD, they layout roughly like below:
                   ...
             </sources>
 
-            <grammar/>
+            < "grammar" >
 
             <make>
                   ...
@@ -45,8 +47,11 @@ Inside the RD, they layout roughly like below:
             ...
     </data>
 
+
     <!-- Define the interfaces to access the exposed table/data -->
     <service id="someService">
+
+            < "core" >
             ...
     </service>
 
@@ -126,19 +131,32 @@ meta         A piece of meta information.
 
 mixins_
 ```````
-* //scs#positions
-* //scs#q3cindex
-* //ssap#hcd
-* //ssap#mixc
-* //ssap#sdm-instance
-* //products#table
-* //obscore#publish
-* //obscore#publishSIAP
-* //obscore#publishSSAPHCD
-* //siap#bbox
-* //siap#pgs
-* //slap#basic
-* //epntap#table
+`//scs#positions <http://docs.g-vo.org/DaCHS/ref.html#the-scs-positions-mixin>`_
+  A mixin adding standardized columns for equatorial positions to the table.
+
+`//scs#q3cindex <http://docs.g-vo.org/DaCHS/ref.html#the-scs-q3cindex-mixin>`_
+  A mixin adding an index to the main equatorial positions.
+
+`//ssap#hcd <http://docs.g-vo.org/DaCHS/ref.html#the-ssap-hcd-mixin>`_
+  This mixin is for "homogeneous" data collections.
+
+`//ssap#mixc <http://docs.g-vo.org/DaCHS/ref.html#the-ssap-mixc-mixin>`_
+  This mixin is for spectral data collections mixing products from various sources.
+
+`//ssap#sdm-instance <http://docs.g-vo.org/DaCHS/ref.html#the-ssap-sdm-instance-mixin>`_
+  This mixin is intended for tables that get serialized into documents conforming to the Spectral Data Model 1, specifically to VOTables.
+
+`//products#table <http://docs.g-vo.org/DaCHS/ref.html#the-products-table-mixin>`_
+  A mixin for tables containing "products".
+
+`//siap#bbox <http://docs.g-vo.org/DaCHS/ref.html#the-siap-bbox-mixin>`_
+  A table mixin for simple support of SIAP based on hand-made bboxes.
+
+`//siap#pgs <http://docs.g-vo.org/DaCHS/ref.html#the-siap-pgs-mixin>`_
+  A table mixin for simple support of SIAP.
+
+`//slap#basic <http://docs.g-vo.org/DaCHS/ref.html#the-slap-basic-mixin>`_
+  This mixin is for tables serving SLAP services, i.e., tables with spectral lines.
 
 
 data
