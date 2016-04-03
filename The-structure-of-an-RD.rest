@@ -137,18 +137,21 @@ mixins_
 
 data
 ----
-``data`` element describes how data should be read into database, to build up the defined `table`(s).
-For such ingestion we will define these other three elements here inside:
+``data`` element describes how data should be read into database, to build up the defined ``table``(s).
+For such ingestion we will define three (child) elements here inside:
 
-``source``
-  bla
+========  ===
+keyword   description
+========  ===
+sources_  Specifies the source location for data. Can be a filename or path-patterns.
+grammar   Specifies how to read the source; matches different data formats. See [#grammars]_ for options.
+make_     Specifies how tables related to this data descriptor should be built.
 
-``grammar``
-  ble
+.. _sources: http://docs.g-vo.org/DaCHS/ref.html#element-sources
 
-``make``
-  bli
+.. _make: http://docs.g-vo.org/DaCHS/ref.html#element-make
 
+.. [#grammars] One of *keyValueGrammar, cdfHeaderGrammar, directGrammar, dictlistGrammar, freeREGrammar, voTableGrammar, customGrammar, rowsetGrammar, fitsTableGrammar, csvGrammar, nullGrammar, fitsProdGrammar, contextGrammar, columnGrammar, embeddedGrammar, binaryGrammar, pdsGrammar, reGrammar, mySQLDumpGrammar*.
 
 service
 -------
