@@ -4,6 +4,8 @@ Writing rules
 This pages are written in reStructuredText(rst). Since it is a very flexible format, some guidelines apply
 to keep consistency throughout the documents.
 
+Furthermore, oftenly used references about this markup are then `Sphinx <http://www.sphinx-doc.org/en/stable/rest.html>`_ documentation and the `docutils quickref <http://docutils.sourceforge.net/docs/user/rst/quickref.html#explicit-markup>`_.
+
 sections
     titles, subtitles, ... follow the following hierarchy:
 
