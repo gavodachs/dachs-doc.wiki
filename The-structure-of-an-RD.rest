@@ -180,3 +180,5 @@ allowed      Comma-separated list of renderer names. See [#services]_ for option
 outputTable  Output fields for this service.
 meta         A piece of meta information.
 ===========  ===================================================================================================
+
+.. [#services] One of 
