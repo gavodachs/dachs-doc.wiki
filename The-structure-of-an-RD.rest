@@ -92,20 +92,22 @@ The following child elements can/should be defined:
 ===========  ===================================================================================================
 keyword      description
 ===========  ===================================================================================================
-onDisk       whether table is in stored in database(True) or in memory(**False**)
-adql         whether table is queryabl through ADQL(True) or not (**False**)
-column       defines a column; properties like name, type, null-value.
-index        name(s) of the column(s) to be used as index [#index]_.
-mixin_       pre-defined set of rules or properties for table cores. See mixins_ for options.
-primary      --
-foreignKeys  --
-dupePolicy   --
-forceUnique  --
-original     --
-meta         --
+onDisk       Whether table is in stored in database(True) or in memory(**False**)
+adql         Whether table is queryabl through ADQL(True) or not (**False**)
+column_      Defines a column; properties like name, type, null-value.
+index        Name(s) of the column(s) to be used as index [#index]_.
+mixin_       Pre-defined set of rules or properties for table cores. See mixins_ for options.
+primary      Comma separated names of columns making up the primary key.
+foreignKey_  Foreign key relation between this table and another one.
+dupePolicy   Handle duplicate rows with identical primary keys. See [#dupepolicy]_ for options.
+forceUnique  Whether(True) or not(**False**) to enforce dupe policy for primary key.
+meta         A piece of meta information.
 ===========  ===================================================================================================
 
 .. [#index] An index is built for oftenly searched columns, this is no more than an optimized view of such columns for querying the table.
+
+.. [#dupepolicy] One of *drop, check, overwrite, dropOld*; defaults to '*check*'
+
 
 mixins_
 ```````
