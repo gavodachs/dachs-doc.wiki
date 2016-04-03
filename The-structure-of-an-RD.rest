@@ -45,7 +45,7 @@ Inside the RD, they layout roughly like below:
 ```
 
 meta
-````
+----
 The ``meta`` elements -- (hierarchically) placed right below the ``resource`` element -- are meant to describe
 the Resource; its contents and purposes. Such metadata are used by IVOA services (e.g, registries) as well as
 user/client interface, to expose or search for contents.
@@ -84,29 +84,46 @@ The complete list of ``meta`` data keywords can be seen at `??? <resource_meta_l
 
 
 table
-`````
-
+-----
 At least one ``table`` element should exist. ``table`` defines the properties of the (internal) database table(s), like ``name``, ``index``, ``primary`` key columns.
 
 The following child elements can/should be defined:
 
-===========  ========================================================================
+===========  ===================================================================================================
 keyword      description
-===========  ========================================================================
+===========  ===================================================================================================
 onDisk       whether table is in stored in database(True) or in memory(**False**)
 adql         whether table is queryabl through ADQL(True) or not (**False**)
 column       defines a column; properties like name, type, null-value.
-indices      name(s) of the column(s) to be used as index.
-mixin        --
+index        name(s) of the column(s) to be used as index [#index]_.
+mixin_       pre-defined set of rules or properties for table cores. See mixins_ for options.
 primary      --
 foreignKeys  --
 dupePolicy   --
 forceUnique  --
 original     --
 meta         --
-===========  ========================================================================
+===========  ===================================================================================================
 
-An index is built for often searched columns, this is no more than an optimized view of such columns for querying the table.
+.. [#index] An index is built for oftenly searched columns, this is no more than an optimized view of such columns for querying the table.
+
+mixins_
+```````
+* //scs#positions
+* //scs#q3cindex
+* //ssap#hcd
+* //ssap#mixc
+* //ssap#sdm-instance
+* //products#table
+* //obscore#publish
+* //obscore#publishSIAP
+* //obscore#publishSSAPHCD
+* //siap#bbox
+* //siap#pgs
+* //slap#basic
+* //epntap#table
+
+.. _mixin: http://docs.g-vo.org/DaCHS/ref.html#mixins
 
 data
 ````
