@@ -184,17 +184,41 @@ meta         A piece of meta information.
 
 cores
 `````
-Here goes a list of some -- most common, straightforward -- cores. You can see the whole list of cores available at `DaCHS documentation <http://docs.g-vo.org/DaCHS/ref.html#cores-available>`_.
+Here goes a list of some -- most common -- cores. You can see the whole list of cores available at `DaCHS documentation <http://docs.g-vo.org/DaCHS/ref.html#cores-available>`_.
 
-* adqlCore
-* datalinkCore
-* dbCore
-* sdmCore
-* siapCutoutCore
-* ssapCore
+`adqlCore <http://docs.g-vo.org/DaCHS/ref.html#id341>`_
+  takes an ADQL query and returns the result of that query in a standard table. The outputTable of an ADQL core must not be defined.
 
-* dataFormatter
-* dataFunction
-* descriptorGenerator
+`datalinkCore <http://docs.g-vo.org/DaCHS/ref.html#id347>`_
+  A core for processing datalink and processed data requests.The input table of this core is dynamically generated from its metaMakers.
+
+`dbCore <http://docs.g-vo.org/DaCHS/ref.html#id348>`_
+  A core performing database queries on one table or view.
+
+`scsCore <http://docs.g-vo.org/DaCHS/ref.html#id360>`_
+  A core performing cone searches. If the core conditions aren't met, this will silently degrade to a plain dbCore.
+
+`sdmCore <http://docs.g-vo.org/DaCHS/ref.html#id361>`_
+  A core for making (VO)Tables according to the Spectral Data Model. Prefer the use of `datalinkCore`, though.
+
+`siapCutoutCore <http://docs.g-vo.org/DaCHS/ref.html#id362>`_
+  A core doing SIAP plus cutouts.
+
+`ssapCore <http://docs.g-vo.org/DaCHS/ref.html#id363>`_
+  A core doing SSAP queries.
+
+
+`dataFormatter <http://docs.g-vo.org/DaCHS/ref.html#id345>`_
+  A procedure application that renders data in a processed service.
+
+`dataFunction <http://docs.g-vo.org/DaCHS/ref.html#id346>`_
+  A procedure application that generates or modifies data in a processed data service.
+
+`descriptorGenerator <http://docs.g-vo.org/DaCHS/ref.html#id350>`_
+  A procedure application for making product descriptors for PUBDIDs.
+
+`metaMaker <http://docs.g-vo.org/DaCHS/ref.html#id355>`_
+  A procedure application that generates metadata for datalink services.
+
 
 .. [#services] One of 
