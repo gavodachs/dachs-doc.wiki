@@ -2,9 +2,43 @@ Here we take a path headed to the service products, to talk about how and what w
 
 The main piece for defining a table is the ``mixin`` component of your ``table`` element (remember `table </the-structure-of-an-rd#the-structure-of-an-rd_table>`_. There is an expressive list of pre-defined mixins_, for most common tables structure out there; but -- if needed -- you can also customize them for particular needs.
 
-For instance, during the very first steps of _Growing-an-RD_ , until `make-it-work/data section </growing-an-rd#growing-an-rd-ssa-form_make-it-work_data-mapping>`_, we were seeing such aspects of the SSA (_hcd mixin_) service. To see the table a service/mixin [*]_
+For instance, during the very first steps of `Growing-an-RD, till make-it-work/data section </growing-an-rd#growing-an-rd-ssa-form_make-it-work_data-mapping>`_, we saw such aspects of the SSA (_hcd mixin_) service. To see the table a service/mixin [*]_ is to deliver we can do something like that and put empty tables up.
+
+For example, we can try to import the following ``test`` tables [*]_:
+(*To ease, I have removed all elements not strictly necessary*)
+```
+<resource schema="test">
+        <table id="main" onDisk="True">
+          <mixin>//scs#positions</mixin>
+        </table>
+        <data id="import">
+          <make table="main"/>
+        </data>
+</resource>
+```
+or
+```
+<resource schema="test">
+        <table id="main" onDisk="True">
+          <mixin
+            fluxCalibration="ABSOLUTE"
+            fluxUnit="erg/(s.cm**2)"
+            spectralUnit="Hz"
+            > //ssap#hcd
+          </mixin>
+        </table>
+        <data id="import">
+          <make table="main"/>
+        </data>
+</resource>
+```
+and then -- after doing ``gavo import test/q.rd`` from inside your DaCHS' ``inputs`` directory -- go to ``localhost/tableinfo/test.main`` to see what is being setup. Those are (examples of) the minimal tables that would be available to the user through (scs and ssa, resp.) service interfaces.
+
+So, our job here is to visualize and understand this internal structure so that we can properly fulfill their requirements (feed information), and possibly expand when necessary.
 
 .. [*] _service_ and _mixin_ are here being used almost indistinctly, once we are talking about the table's structure to fit a service expected output.
+
+.. [*] notice that both examples are to setup a ``main`` table for ``test`` schema, both can not run simultaneously; try one, and then the other.
 
 SSA
 ===
