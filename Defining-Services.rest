@@ -1,4 +1,13 @@
-Here we go in a more direct goal towards the services: what to absolutely define to have service's data complete.
+Here we take a path headed to the service products, to talk about how and what we need to define to have a service's data product completely defined.
 
-The main piece of an RD defining a table is in the ``mixin`` component of your ``table`` element (remember `table </the-structure-of-an-rd#the-structure-of-an-rd_table>`_. Those already available define the most common tables structure out there; if needed, you can also customize one for particular needs.
+The main piece for defining a table is the ``mixin`` component of your ``table`` element (remember `table </the-structure-of-an-rd#the-structure-of-an-rd_table>`_. There is an expressive list of pre-defined mixins_, for most common tables structure out there; but -- if needed -- you can also customize them for particular needs.
 
+For instance, during the very first steps of _Growing-an-RD_ , until `make-it-work/data section </growing-an-rd#growing-an-rd-ssa-form_make-it-work_data-mapping>`_, we were seeing such aspects of the SSA (_hcd mixin_) service. To see the table a service/mixin [*]_
+
+.. [*] _service_ and _mixin_ are here being used almost indistinctly, once we are talking about the table's structure to fit a service expected output.
+
+SSA
+===
+
+
+.. _mixins: http://docs.g-vo.org/DaCHS/ref.html#mixins
