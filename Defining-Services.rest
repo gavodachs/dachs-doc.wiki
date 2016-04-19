@@ -1,0 +1,4 @@
+Here we go in a more direct goal towards the services: what to absolutely define to have service's data complete.
+
+The main piece of an RD defining a table is in the ``mixin`` component of your ``table`` element (remember `table </the-structure-of-an-rd#the-structure-of-an-rd_table>`_. Those already available define the most common tables structure out there; if needed, you can also customize one for particular needs.
+
