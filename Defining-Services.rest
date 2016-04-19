@@ -32,7 +32,7 @@ or
         </data>
 </resource>
 ```
-and then -- after doing ``gavo import test/q.rd`` from inside your DaCHS' ``inputs`` directory -- go to ``localhost/tableinfo/test.main`` to see what is being setup. Those are (examples of) the minimal tables that would be available to the user through (scs and ssa, resp.) service interfaces.
+and then -- after doing ``gavo import test/q.rd`` from inside your DaCHS' ``inputs`` directory -- go to ``http://localhost/tableinfo/test.main`` to see what is being setup. Those are (examples of) the minimal tables that would be available to the user through (scs and ssa, resp.) service interfaces.
 
 So, our job here is to visualize and understand this internal structure so that we can properly fulfill their requirements (feed information), and possibly expand when necessary.
 
