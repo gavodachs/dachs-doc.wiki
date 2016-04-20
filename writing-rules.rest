@@ -1,0 +1,19 @@
+Writing rules
+=============
+
+This pages are written in reStructuredText(rst). Since it is a very flexible format, some guidelines apply
+to keep consistency throughout the documents.
+
+Furthermore, oftenly used references about this markup are then `sphinx <http://www.sphinx-doc.org/en/stable/rest.html>`_ documentation and the `docutils quickref <http://docutils.sourceforge.net/docs/user/rst/quickref.html>`_.
+
+sections
+    titles, subtitles, ... follow the following hierarchy:
+
+    * (H1) ===
+    * (H2) ---
+    * (H3) ```
+    * (H4) ...
+
+bullets
+    * first level: '*'
+    * second level: '-'
