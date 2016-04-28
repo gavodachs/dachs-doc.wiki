@@ -1,3 +1,11 @@
 DaCHS allows you to process your data while it is being ingested; and that can be done in different levels, from variables type casting to units conversion to complex,multiple variables computing. For the simple/common ones (e.g, units conversion), DaCHS even provides you an API; for more complex tasks, you can define your custom *python* code.
 
-In your RD there are a couple of places you can place such processing calls.
+In your RD there are a couple of places you can trigger such processing calls. One of these places is in the ``rowmaker`` element.
+
+apply_
+  ``apply`` elements allow you to embed python code.
+
+
+
+
+.. _apply: http://docs.g-vo.org/DaCHS/ref.html#element-apply
