@@ -58,6 +58,8 @@ Inside the RD, they layout roughly like below:
 </resource>
 ```
 
+
+
 meta
 ----
 The ``meta`` elements -- (hierarchically) placed right below the ``resource`` element -- are meant to describe
@@ -95,6 +97,7 @@ The complete list of ``meta`` data keywords can be seen at `??? <resource_meta_l
 .. _IVOA Vocabulary Explorer: http://www.ivoa.net/rdf/Vocabularies/vocabularies-20091007/AAkeys/AAkeys.html
 
 .. [#footnote] One of *Other, Archive, Bibliography, Catalog, Journal, Library, Simulation, Survey, Transformation, Education, Outreach, EPOResource, Animation, Artwork, Background, BasicData, Historical, Photographic, Press, Organisation, Project, Registry*.
+
 
 
 table
@@ -159,24 +162,46 @@ mixins_
   This mixin is for tables serving SLAP services, i.e., tables with spectral lines.
 
 
+
 data
 ----
 ``data`` element describes how data should be read into database, to build up the defined ``table``(s).
 For such ingestion we will define three (child) elements here inside:
 
-===========  ===================================================================================================
-keyword      description
-===========  ===================================================================================================
-sources_     Specifies the source location for data. Can be a filename or path-patterns.
-grammar      Specifies how to read the source; matches different data formats. See [#grammars]_ for options.
-make_        Specifies how tables related to this data descriptor should be built.
-===========  ===================================================================================================
+============  =================================================================================================
+keyword        description
+============  =================================================================================================
+sources_       Specifies the source location for data. Can be a filename or path-patterns.
+"grammars_"    Specifies how to read the source; matches different data formats. `See below <grammars>`_.
+rowmaker_      Specifies how to map grammar keys to table columns.
+make_          Specifies how each table should be built, from specified grammar/sources, with rowmaker's help.
+============  =================================================================================================
+
+grammars
+````````
+The actual element to use is one of: *keyValueGrammar, cdfHeaderGrammar, directGrammar, dictlistGrammar, freeREGrammar, voTableGrammar, customGrammar, rowsetGrammar, fitsTableGrammar, csvGrammar, nullGrammar, fitsProdGrammar, contextGrammar, columnGrammar, embeddedGrammar, binaryGrammar, pdsGrammar, reGrammar, mySQLDumpGrammar*.
+
+rowmaker
+````````
+Responsible for mapping data read by ``"grammar"`` into ``table`` columns, ``rowmaker`` is where you can apply any processing alongside table rows (i.e, across data columns).
+
+The minimal ``rowmaker`` element to declare is:
+```
+    <rowmaker idmaps="*" />
+```
+Which is to say: "take every element from the input data -- named as specified in 'grammar' -- an map them to 'table'; untouched".
+
+After that, further processing can be done:
+* through ``ignoreOn`` element: to filter rows out criteria-based;
+* through ``map`` element: to map a value (from grammar, referenced by ``source`` or ``var``) to a ``key`` (on table, a column name);
+* through ``var`` element: declare a new variable into the input/grammar row. This element is processed **before** ``apply`` elements
+* through ``apply`` element: here is where code fragment can be placed to manipulate the ``vars`` as you wish.
+
 
 .. _sources: http://docs.g-vo.org/DaCHS/ref.html#element-sources
 
 .. _make: http://docs.g-vo.org/DaCHS/ref.html#element-make
 
-.. [#grammars] One of *keyValueGrammar, cdfHeaderGrammar, directGrammar, dictlistGrammar, freeREGrammar, voTableGrammar, customGrammar, rowsetGrammar, fitsTableGrammar, csvGrammar, nullGrammar, fitsProdGrammar, contextGrammar, columnGrammar, embeddedGrammar, binaryGrammar, pdsGrammar, reGrammar, mySQLDumpGrammar*.
 
 
 service
