@@ -1,7 +1,7 @@
 DaCHS
 #####
 
-`About DaCHS <http://docs.g-vo.org/DaCHS/>`_
+`About DaCHS <http://dachs-doc.readthedocs.io/>`_
 
   The following documents have a lot of links to DaCHS' `Reference documentation`__, 
   where a technical language is in place. To better succeed there, *don't forget to 
