@@ -9,10 +9,12 @@ meta_
 
 table_
   defines the columns to store data in the database.
-* table_mixins_
+* mixins_
 
 data_
   reads data sources and ingests into the database.
+* grammars_
+* rowmakers_
 
 service_
   defines clients' interfaces to access the data.
