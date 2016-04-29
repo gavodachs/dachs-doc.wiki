@@ -13,7 +13,7 @@ table_
 
 data_
   reads data sources and ingests into the database.
-* grammars_
+* "grammars_"
 * rowmaker_
 
 service_
