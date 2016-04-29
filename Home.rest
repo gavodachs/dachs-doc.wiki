@@ -10,14 +10,14 @@ DaCHS
   where terminology is explained as well as Resource Descriptor's basic internals.
 
 * `The structure of an RD <The-structure-of-an-RD>`_
-* `Growing an RD <[tutorial] growing-an-rd>`_
+* `Growing an RD <[tutorial]-growing-an-rd>`_
 * `Defining tables <defining-tables>`_
 
 
 non-dachs
 #########
 
-* `docs writing <[appendix] writing-rules>`_
+* `docs writing <[appendix]-writing-rules>`_
 
 
 
