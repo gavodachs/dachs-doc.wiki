@@ -6,8 +6,10 @@ A Resource Descriptor(RD) is composed by four main blocks:
 meta_
   a set of elements describing what's in the resource.
 
+
 table_
   defines the columns to store data in the database.
+* table_mixins_
 
 data_
   reads data sources and ingests into the database.
