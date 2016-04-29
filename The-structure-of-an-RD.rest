@@ -200,9 +200,10 @@ The minimal ``rowmaker`` element to declare is:
 Which is to say: "take every element from the input data -- named as specified in 'grammar' -- an map them to 'table', untouched".
 
 After that, further processing can be done:
+
 * through `ignoreOn`_ element: to filter rows out, based on some criteria;
-* through `map`_ element: to map a value (from grammar, referenced by ``source`` or ``var``) to a ``key`` (on table, a column name);
-* through `var`_ element: declare a new variable into the input/grammar row. This element is processed **before** ``apply`` elements
+* through `map`_ element: to map a value (from grammar) to a ``key`` (on table, a column name);
+* through `var`_ element: declare a new variable into the row in context. This element is processed **before** ``apply`` elements
 * through `apply`_ element: here is where code fragment can be placed to manipulate the ``vars`` as you wish.
 
 
