@@ -14,7 +14,7 @@ table_
 data_
   reads data sources and ingests into the database.
 * grammars_
-* rowmakers_
+* rowmaker_
 
 service_
   defines clients' interfaces to access the data.
