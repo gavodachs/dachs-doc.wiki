@@ -1,0 +1,25 @@
+DaCHS
+#####
+
+`About DaCHS <http://dachs-doc.readthedocs.io/>`_
+
+  The following documents have a lot of links to DaCHS' `Reference documentation`__, 
+  where a technical language is in place. To better succeed there, *don't forget to 
+  read the introductory part of DaCHS reference document*
+  -- `here <http://docs.g-vo.org/DaCHS/ref.html#resource-descriptor-element-reference>`_ --
+  where terminology is explained as well as Resource Descriptor's basic internals.
+
+* `The structure of an RD <The-structure-of-an-RD>`_
+* `Growing an RD <[tutorial]-growing-an-rd>`_
+* `Defining tables <defining-tables>`_
+
+
+non-dachs
+#########
+
+* `docs writing <[appendix]-writing-rules>`_
+
+
+
+.. _refpage: http://docs.g-vo.org/DaCHS/ref.html
+__ refpage_
