@@ -1,11 +1,35 @@
 DaCHS allows you to process your data while it is being ingested -- *i.e.*, inside your RD; and that can be done in different levels, from variables type casting to units conversion to complex,multiple variables computing. For the simple/common ones (e.g, units conversion), DaCHS even provides you an API; for more complex tasks, you can define your custom *python* code.
 
-In your RD there are a couple of places you can trigger such processing calls. One of these places is in the ``rowmaker`` element, inside ``data`` block [#]_.
+In your RD there are a couple of places where you can trigger such processing calls.
+
+One of these places is the ``apply`` element, inside ``data``'s ``rowmaker`` element, the other one is from the grammar element, through the ``rowfilter`` [#]_:
 
 apply_
-  ``apply`` elements allow you to embed python code.
+  ``apply`` elements allow you to embed python code. The way to do it is by wrapping your code fragment in a ``code`` element:
+
+```
+    <apply name="myProcessing">
+      <code>
+        if something is False:
+            pass
+      </code>
+    </apply>
+```
+
+**TODO**: ``apply`` element can have a ``procDef`` argument [#]_
+
+**TODO**: namespace, variables/structures available to manipulate
 
 
+rowfilter_
+  ``rowfilter`` is like ``apply`` (i.e, same structure), but meant to be used only inside a grammar element. You can then access (only) whatever comes from the grammar: dictionaries named ``row`` are available to consume. The way to access such data is through a call to ``row[key]`` [*]_. At the end of rowfilter's ``code`` block there should be a ``yield`` call, at least. In reality, you can place as many ``yield`` calls as you feel like, generating a number of rows accordingly.
 
-.. [#] the-structure-of-an-rd_data_rowmaker_
+
+Besides the ``code`` element used to declare the python code fragment, one can use the ``setup`` element as a particular code block for (global) namespace setup -- to be used on subsequent code blocks. Worth of noticing, the ``bind`` element is a handling element to a direct solution in assigning (new) values to variables in the namespace.
+
+
+.. [#] `The structure of an RD : data <The-structure-of-an-RD#the-structure-of-an-rd_data>`_
+.. [#] procDef internal link
+.. [*] ``key`` is...?
 .. _apply: http://docs.g-vo.org/DaCHS/ref.html#element-apply
+.. _rowfilter: http://docs.g-vo.org/DaCHS/ref.html#element-rowfilter
