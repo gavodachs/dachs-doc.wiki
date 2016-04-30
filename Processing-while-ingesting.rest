@@ -5,7 +5,7 @@ In your RD there are a couple of places where you can trigger such processing ca
 One of these places is the ``apply`` element, inside ``data``'s ``rowmaker`` element, the other one is from the grammar element, through the ``rowfilter`` [#]_:
 
 apply_
-  ``apply`` elements allow you to embed python code. The way to do it is by wrapping your code fragment in a ``code`` element:
+  ``apply`` elements allow you to embed python code. The way to do it is by wrapping your code fragment in a ``code`` element, as shown right below. The namespace in place provides data from *grammar* through the ``vars`` dictionary; where *key:value*(s) can be not only accessed but added/modified.
 
 ```
     <apply name="myProcessing">
@@ -24,8 +24,22 @@ apply_
 rowfilter_
   ``rowfilter`` is like ``apply`` (i.e, same structure), but meant to be used only inside a grammar element. You can then access (only) whatever comes from the grammar: dictionaries named ``row`` are available to consume. The way to access such data is through a call to ``row[key]`` [*]_. At the end of rowfilter's ``code`` block there should be a ``yield`` call, at least. In reality, you can place as many ``yield`` calls as you feel like, generating a number of rows accordingly.
 
+```
+    <rowfilter name="myRowGen">
+      <code>
+        <!-- do something -->
+        yield row
+      </code>
+    </rowfilter>
+```
 
-Besides the ``code`` element used to declare the python code fragment, one can use the ``setup`` element as a particular code block for (global) namespace setup -- to be used on subsequent code blocks. Worth of noticing, the ``bind`` element is a handling element to a direct solution in assigning (new) values to variables in the namespace.
+  As ``apply``, ``rowfilter`` elements can be declared more than once, or none at all.
+
+  The (``row`` dictionary) keywords available are given by the specific grammar in use *and/if* by preceding procedures. For example, if you declare two ``rowfilter`` elements, where the first one calls a ``procDef`` (procedure definition) defined by ``//products#define``, the second one will see ``row`` containing the grammar source data *plus* the keywords defined in ``//products#define``.
+
+
+setup_ & bind_
+  Besides the ``code`` element used to declare the python code fragment, one can use the ``setup`` element as a particular code block for (global) namespace setup -- to be used on subsequent code blocks. Worth of noticing, the ``bind`` element is a handling element to a direct solution in assigning (new) values to variables in the namespace.
 
 
 .. [#] `The structure of an RD : data <The-structure-of-an-RD#the-structure-of-an-rd_data>`_
@@ -33,3 +47,5 @@ Besides the ``code`` element used to declare the python code fragment, one can u
 .. [*] ``key`` is...?
 .. _apply: http://docs.g-vo.org/DaCHS/ref.html#element-apply
 .. _rowfilter: http://docs.g-vo.org/DaCHS/ref.html#element-rowfilter
+.. _setup: http://docs.g-vo.org/DaCHS/ref.html#element-setup
+.. _bind: http://docs.g-vo.org/DaCHS/ref.html#element-bind
