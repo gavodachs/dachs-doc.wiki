@@ -44,6 +44,24 @@ setup_ & bind_
   Besides the ``code`` element used to declare the python code fragment, one can use the ``setup`` element as a particular code block for (global) namespace setup -- to be used on subsequent code blocks. Worth of noticing, the ``bind`` element is a handling element to a direct solution in assigning (new) values to variables in the namespace.
 
 
+-----
+
+Mind
+====
+* `execute <http://docs.g-vo.org/DaCHS/ref.html#element-execute>`_
+  * `job <http://docs.g-vo.org/DaCHS/ref.html#element-job>`_
+* `script <http://docs.g-vo.org/DaCHS/ref.html#element-script>`_
+* `procDef <http://docs.g-vo.org/DaCHS/ref.html#element-procdef>`_
+* `setup <http://docs.g-vo.org/DaCHS/ref.html#element-setup>`_
+* `LOOP <http://docs.g-vo.org/DaCHS/ref.html#element-loop>`_
+* `embeddedGrammar <http://docs.g-vo.org/DaCHS/ref.html#element-embeddedgrammar>`_
+  * `iterator <http://docs.g-vo.org/DaCHS/ref.html#element-iterator>`_
+  * `pargetter <http://docs.g-vo.org/DaCHS/ref.html#element-pargetter>`_
+* `sourceFields <http://docs.g-vo.org/DaCHS/ref.html#element-sourcefields>`_
+* `metaMaker <http://docs.g-vo.org/DaCHS/ref.html#element-metamaker>`_
+
+
+
 .. [#] `The structure of an RD : data <The-structure-of-an-RD#the-structure-of-an-rd_data>`_
 .. [#] procDef internal link
 .. [*] ``key`` is...?
