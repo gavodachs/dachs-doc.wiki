@@ -51,3 +51,16 @@ The way to fill an ssa table then is through the use of the (also pre-defined) p
 Also, to properly setup the necessary (ssa) service, we have to call the ``//products@define`` at the grammar's ``rowfilter`` element. 
 
 .. _mixins: http://docs.g-vo.org/DaCHS/ref.html#mixins
+
+
+
+Output
+======
+
+**TODO**: `outputField <http://docs.g-vo.org/DaCHS/ref.html#element-outputfield>`_
+
+
+Mind
+====
+
+* `DataLink <http://docs.g-vo.org/DaCHS/ref.html#datalink-cores>`_
