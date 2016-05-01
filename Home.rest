@@ -12,7 +12,6 @@ DaCHS
 * `The structure of an RD <The-structure-of-an-RD>`_
 * `Growing an RD <[tutorial]-growing-an-rd>`_
 * `Defining tables <defining-tables>`_
-* `Pre-defined procedures <predefined-procedures>`_
 
 
 non-dachs
