@@ -1,13 +1,23 @@
 DaCHS
 #####
 
-`About DaCHS <http://dachs-doc.readthedocs.io/>`_
+*Notice that the following pages provide a complementary layer of documentation for* `GAVO's DaCHS`__
+*software, it has no ambition of replacing the original one but to add higher level words to those. 
+The goal is to provide examples, gotchas, practical information guided by users experience.*
 
-  The following documents have a lot of links to DaCHS' `Reference documentation`__, 
+__ dachsdoc_
+
+`About DaCHS`__
+
+__ rtdpage_
+
+  The documents below make extensive use of DaCHS' `Reference documentation`__ page, 
   where a technical language is in place. To better succeed there, *don't forget to 
   read the introductory part of DaCHS reference document*
   -- `here <http://docs.g-vo.org/DaCHS/ref.html#resource-descriptor-element-reference>`_ --
   where terminology is explained as well as Resource Descriptor's basic internals.
+
+__ refpage_
 
 * `The structure of an RD <The-structure-of-an-RD>`_
 * `Growing an RD <[tutorial]-growing-an-rd>`_
@@ -24,5 +34,6 @@ non-dachs
 
 
 
+.. _dachsdoc: http://docs.g-vo.org/DaCHS/
+.. _rtdpage: http://dachs-doc.readthedocs.io/
 .. _refpage: http://docs.g-vo.org/DaCHS/ref.html
-__ refpage_
