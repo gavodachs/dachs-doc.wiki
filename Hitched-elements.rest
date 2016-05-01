@@ -1,0 +1,3 @@
+//products#define & //products#table
+  * http://docs.g-vo.org/DaCHS/ref.html#products-define
+  * http://docs.g-vo.org/DaCHS/ref.html#the-products-table-mixin
