@@ -5,7 +5,7 @@ In your RD there are a couple of places where you can trigger such processing ca
 One of these places is the ``apply`` element, inside ``data``'s ``rowmaker`` element, the other one is from the grammar element, through the ``rowfilter`` [#]_:
 
 apply_
-  ``apply`` elements allow you to embed python code. The way to do it is by wrapping your code fragment in a ``code`` element, as shown right below. The namespace in place provides data from *grammar* through the ``vars`` dictionary; where *key:value*(s) can be not only accessed but added/modified.
+  ``apply`` elements allow you to embed python code. The way to do it is by wrapping your code fragment in a ``code`` element, as shown right below. The namespace in place provides data from *grammar* through the ``vars`` dictionary; where *key:value*  can be not only accessed but added/modified.
 
 ```
     <apply name="myProcessing">
