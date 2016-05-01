@@ -48,15 +48,20 @@ setup_ & bind_
 
 Mind
 ====
+
 * `execute <http://docs.g-vo.org/DaCHS/ref.html#element-execute>`_
-  * `job <http://docs.g-vo.org/DaCHS/ref.html#element-job>`_
+
+  - `job <http://docs.g-vo.org/DaCHS/ref.html#element-job>`_
+
 * `script <http://docs.g-vo.org/DaCHS/ref.html#element-script>`_
 * `procDef <http://docs.g-vo.org/DaCHS/ref.html#element-procdef>`_
 * `setup <http://docs.g-vo.org/DaCHS/ref.html#element-setup>`_
 * `LOOP <http://docs.g-vo.org/DaCHS/ref.html#element-loop>`_
 * `embeddedGrammar <http://docs.g-vo.org/DaCHS/ref.html#element-embeddedgrammar>`_
-  * `iterator <http://docs.g-vo.org/DaCHS/ref.html#element-iterator>`_
-  * `pargetter <http://docs.g-vo.org/DaCHS/ref.html#element-pargetter>`_
+
+  - `iterator <http://docs.g-vo.org/DaCHS/ref.html#element-iterator>`_
+  - `pargetter <http://docs.g-vo.org/DaCHS/ref.html#element-pargetter>`_
+
 * `sourceFields <http://docs.g-vo.org/DaCHS/ref.html#element-sourcefields>`_
 * `metaMaker <http://docs.g-vo.org/DaCHS/ref.html#element-metamaker>`_
 
