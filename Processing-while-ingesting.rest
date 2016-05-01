@@ -33,9 +33,11 @@ rowfilter_
     </rowfilter>
 ```
 
-  As ``apply``, ``rowfilter`` elements can be declared more than once, or none at all.
+As ``apply``, ``rowfilter`` elements can be declared **more than once, or none at all**; being executed in sequence.
 
-  The (``row`` dictionary) keywords available are given by the specific grammar in use *and/if* by preceding procedures. For example, if you declare two ``rowfilter`` elements, where the first one calls a ``procDef`` (procedure definition) defined by ``//products#define``, the second one will see ``row`` containing the grammar source data *plus* the keywords defined in ``//products#define``.
+The (``row`` dictionary) keywords available are given by the specific grammar in use and (*if*) by preceding procedures.
+
+For instance, if you consider declaring two ``rowfilter`` elements, where the first one calls the (procedure definition) ``procDef = //products#define``, the second ``rowfilter`` block will see ``row`` containing the grammar source data *plus* the keywords defined in ``//products#define``.
 
 
 setup_ & bind_
