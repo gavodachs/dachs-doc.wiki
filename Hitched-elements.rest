@@ -1,3 +1,9 @@
 //products#define & //products#table
   * http://docs.g-vo.org/DaCHS/ref.html#products-define
   * http://docs.g-vo.org/DaCHS/ref.html#the-products-table-mixin
+
+//ssap#hcd & //ssap#setMeta
+
+//ssap#mixc & //ssap#setMixcMeta
+
+//ssap#setMixcMeta & //ssap#setMeta
