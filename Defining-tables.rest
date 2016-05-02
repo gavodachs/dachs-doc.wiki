@@ -52,11 +52,16 @@ Also, to properly setup the necessary (ssa) service, we have to call the ``//pro
 
 Summary
   So, to have the SSA table, minimally working, be sure to have:
-|  ``table`` calling one of ``//ssap#hcd`` or ``//ssap#mixc`` as ``mixin`` argument
-|    -> depending on the chosen ``mixin`` remember to define at least the parameters without defaults
-|  ``data``'s grammar calling a ``rowfilter`` with ``procDef=//products#define``
-|  ``make``'s ``rowmaker``  should call an ``apply`` with ``procDef=//ssap#setMeta``
-|    -> if ``mixc`` was used on ``table``, ``apply`` should call *also* ``procDef=//ssap#setMixcMeta``
+
+    ``table`` calling one of ``//ssap#hcd`` or ``//ssap#mixc`` as ``mixin`` argument
+
+      -> depending on the chosen ``mixin`` remember to define at least the parameters without defaults
+
+    ``data``'s grammar calling a ``rowfilter`` with ``procDef=//products#define``
+
+    ``make``'s ``rowmaker``  should call an ``apply`` with ``procDef=//ssap#setMeta``
+
+      -> if ``mixc`` was used on ``table``, ``apply`` should call *also* ``procDef=//ssap#setMixcMeta``
 
  
 .. [*] Parameters can be seeing as values to be replicated to every entry of the table, defining columns of constant values.
