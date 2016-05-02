@@ -42,14 +42,18 @@ So, our job here is to visualize and understand this internal structure so that 
 
 SSA
 ===
-The (pre-defined) mixins for ssa are: ``//ssap#hcd`` and ``//ssap#mixc``. They only differentiate in what regards a set of parameters. Parameters can be seeing as values to be replicated to every entry of the table, defining columns of constant values. Since *hcd* is meant to declare (spectral) data produced by the same instrument/pipeline it has a larger set of (pre-defined) parameters. On the other hand, *mixc* if meant for more heterogenous datasets, where some "parameters" -- like ``fluxCalibration``, for example -- would possibly change across table's entries, and so they must be define for each entry.
+The (pre-defined) mixins for ssa are: ``//ssap#hcd`` and ``//ssap#mixc``. They differentiate in what regards a set of constant parameters [*]_; *hcd* has a larger set of (pre-defined) parameters, as it is meant to declare (spectral) data produced by the same instrument/pipeline (*i.e,* homogeneous dataset); while *mixc* is meant for heterogenous datasets, where some "parameters" -- like ``fluxCalibration``, for example -- would possibly change across table's entries, and so they must be define for each row.
 
 The parameters available for each mixin can be seeing at `//ssap#hcd <http://docs.g-vo.org/DaCHS/ref.html#the-ssap-hcd-mixin>`_ and `//ssap#mixc <http://docs.g-vo.org/DaCHS/ref.html#the-ssap-mixc-mixin>`_ DaCHS' documentation.
 
-The way to fill an ssa table then is through the use of the (also pre-defined) procedures ``//ssap#setMeta`` and ``//ssap#setMixcMeta``. The latter is used for when the *mixc* mixin is in place, and should be in conjunction with the former. They are used from inside a ``rowmaker`` element, which is inside a ``make`` element.
+The way to fill an ssa table is through the use of the (pre-defined) procedures: ``//ssap#setMeta`` and ``//ssap#setMixcMeta``. The latter -- *setMixcMeta* -- is used after the primer -- *setMeta* -- when the *mixc* mixin is called. Such procedures are called from ``rowmaker`` element ``procDef`` argument.
 
-Also, to properly setup the necessary (ssa) service, we have to call the ``//products@define`` at the grammar's ``rowfilter`` element. 
+Also, to properly setup the necessary (ssa) service, we have to call the ``//products#define`` at (grammar's) ``rowfilter``.
 
+Summary
+
+ 
+.. [*] Parameters can be seeing as values to be replicated to every entry of the table, defining columns of constant values.
 .. _mixins: http://docs.g-vo.org/DaCHS/ref.html#mixins
 
 
@@ -62,5 +66,5 @@ Output
 
 Mind
 ====
-
+* `Products (define) <http://docs.g-vo.org/DaCHS/ref.html#products-define>`_
 * `DataLink <http://docs.g-vo.org/DaCHS/ref.html#datalink-cores>`_
