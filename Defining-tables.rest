@@ -1,7 +1,7 @@
 Defining table products
 #######################
 
-Here we take a path focusing on the final products, what is delivered by the `service` interfaces.
+Here we take a path focusing on the final products, what is delivered by the ``service`` interfaces.
 
 Some services deliver pre-defined tables -- or products; the words get mixed, I'll try my best, you have to follow ;). That is the case for *SSA*, for example. Let us here, then, understand how are those tables defined and see the steps to fill them.
 
