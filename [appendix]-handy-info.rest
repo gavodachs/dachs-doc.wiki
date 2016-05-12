@@ -16,3 +16,24 @@ type keyword           description
 ``time``               a time.  See timestamp.
 ``box``                a rectangle.
 =====================  =========================================================
+
+
+UCDs
+  From the list of all (1+ standard) UCDs, `from IVOA's document <http://www.ivoa.net/documents/REC/UCD/UCDlist-20070402.html#_Toc163276347>`_, I highlight below some of (my) common use:
+
+===================  ====================================================  ===========
+UCD                  description                                           syntax code
+===================  ====================================================  ===========
+meta.id              Identifier, name or designation                        P
+meta.main            Main value of something                                S
+meta.ucd             UCD                                                    Q
+meta.unit            Unit                                                   P
+pos.healpix          Hierarchical Equal Area IsoLatitude Pixelization       Q
+pos.eq.ra            Right ascension in equatorial coordinates              Q
+pos.eq.dec           Declination in equatorial coordinates                  Q
+pos.eq               Equatorial coordinates                                 S
+phot.mag             Photometric magnitude                                  E
+phot.flux.density    Flux density (per wl/freq/energy interval)             E
+stat.error           Statistical error                                      P
+stat.error.sys       Systematic error                                       P
+===================  ====================================================  ===========
