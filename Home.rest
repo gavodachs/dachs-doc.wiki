@@ -2,8 +2,8 @@ DaCHS
 #####
 
 *Notice that the following pages provide a complementary layer of documentation for* `GAVO's DaCHS`__
-*software, it has no ambition of replacing the original one but to add higher level words to those. 
-The goal is to provide examples, gotchas, practical information guided by users experience.*
+*software, it has no ambition of replacing the original one but to add to it. 
+The goal is to provide examples, gotchas, practical information driven by user(s) experience.*
 
 __ dachsdoc_
 
