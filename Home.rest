@@ -24,7 +24,7 @@ __ refpage_
 * `Defining tables <defining-tables>`_
 * `Processing while ingesting <processing-while-ingesting>`_
 * `Hitched elements <hitched-elements>`_
-
+* `Shortcuts <[appendix]-handy-info>`_
 
 
 non-dachs
