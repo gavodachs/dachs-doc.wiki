@@ -37,3 +37,9 @@ phot.flux.density    Flux density (per wl/freq/energy interval)             E
 stat.error           Statistical error                                      P
 stat.error.sys       Systematic error                                       P
 ===================  ====================================================  ===========
+* Code “P” means that the word can only be used as “primary” or first word;
+* “S” stands for only secondary: the word cannot be used as the first word to describe a single quantity;
+* “Q” means that the word can be used indifferently as first or secondary word;
+* “E” means a photometric quantity, and can be followed by a word describing a part of the electromagnetic spectrum
+* “C” is a colour index, and can be followed by two successive word describing a part of the electromagnetic spectrum;
+* “V” stands for vector. Such a word can be followed by another describing the axis or reference frame in which the measurement is done
