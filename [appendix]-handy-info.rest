@@ -25,6 +25,7 @@ UCDs
 UCD                  description                                           syntax code
 ===================  ====================================================  ===========
 meta.id              Identifier, name or designation                        P
+meta.record          Record number                                          P
 meta.main            Main value of something                                S
 meta.ucd             UCD                                                    Q
 meta.unit            Unit                                                   P
