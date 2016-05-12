@@ -1,0 +1,18 @@
+
+Data types
+  From Dachs-Doc' `columns definition <http://dachs-doc.readthedocs.io/en/latest/tutorial.html#column-definition>`_,  we have the following datatypes (non-exaustive)
+
+=====================  =========================================================
+type keyword           description
+=====================  =========================================================
+``text``               a string.  You could also use types with explicit length.
+``real``               a real number.
+``double precision``   a floating point number for high precision.
+``integer``            typically a 32-bit integer.
+``bigint``             typically a 64-bit integer.
+``smallint``           typically a 16-bit integer.
+``timestamp``          a combination of date and time.
+``date``               a date.  See timestamp.
+``time``               a time.  See timestamp.
+``box``                a rectangle.
+=====================  =========================================================
