@@ -1,4 +1,9 @@
-Here we take a path headed to the service products, to talk about how and what we need to define to have a service's data product completely defined.
+Defining table products
+#######################
+
+Here we take a path focusing on the final products, what is delivered by the `service` interfaces.
+
+Some services deliver pre-defined tables -- or products; the words get mixed, I'll try my best, you have to follow ;). That is the case for *SSA*, for example. Let us here, then, understand how are those tables defined and see the steps to fill them.
 
 The main piece for defining a table is the ``mixin`` component of your ``table`` element (remember `table </the-structure-of-an-rd#the-structure-of-an-rd_table>`_. There is an expressive list of pre-defined mixins_, for most common tables structure out there; but -- if needed -- you can also customize them for particular needs.
 
