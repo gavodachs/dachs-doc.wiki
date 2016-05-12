@@ -15,7 +15,7 @@ __ rtdpage_
   where a technical language is in place. To better succeed there, *don't forget to 
   read the introductory part of DaCHS reference document*
   -- `here <http://docs.g-vo.org/DaCHS/ref.html#resource-descriptor-element-reference>`_ --
-  where terminology is explained as well as Resource Descriptor's basic internals.
+  where terminology is explained as well as Resource Descriptor's basics.
 
 __ refpage_
 
