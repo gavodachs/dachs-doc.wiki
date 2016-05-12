@@ -5,7 +5,7 @@ Data types
 =====================  =========================================================
 type keyword           description
 =====================  =========================================================
-``text``               a string.  You could also use types with explicit length.
+``text``               a string/char.
 ``real``               a real number.
 ``double precision``   a floating point number for high precision.
 ``integer``            typically a 32-bit integer.
