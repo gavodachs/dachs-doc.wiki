@@ -3,21 +3,22 @@ The structure of an RD
 
 A Resource Descriptor(RD) is composed by four main blocks:
 
-meta_
-  a set of elements describing what's in the resource.
+* meta_ : a set of elements describing what's in the resource.
+* table_ : defines the columns to store data in the database.
 
+  * mixin_
 
-table_
-  defines the columns to store data in the database.
-* mixins_
+* data_ : reads data sources and ingests into the database.
 
-data_
-  reads data sources and ingests into the database.
-* "grammars_"
-* rowmaker_
+  * sources_
+  * "grammars_"
+  * make_
 
-service_
-  defines clients' interfaces to access the data.
+* service_ : defines clients' interfaces to access the data.
+
+  * "cores_"
+  * "renderers_"
+
 
 Inside the RD, they layout roughly like below:
 
@@ -133,11 +134,12 @@ meta         A piece of meta information.
 
 .. _foreignKey: http://docs.g-vo.org/DaCHS/ref.html#element-foreignkey
 
-.. _mixin: http://docs.g-vo.org/DaCHS/ref.html#mixins
 
 
-mixins
-------
+mixin
+-----
+`Element documentation <http://docs.g-vo.org/DaCHS/ref.html#mixins>`_
+
 `//scs#positions <http://docs.g-vo.org/DaCHS/ref.html#the-scs-positions-mixin>`_
   A mixin adding standardized columns for equatorial positions to the table.
 
@@ -176,19 +178,52 @@ For such ingestion we will define three (child) elements here inside:
 keyword        description
 ============  =================================================================================================
 sources_       Specifies the source location for data. Can be a filename or path-patterns.
-"grammars_"    Specifies how to read the source; matches different data formats. `See below <grammars>`_.
-rowmaker_      Specifies how to map grammar keys to table columns.
+grammars_      Specifies how to read the source; matches different data formats. `See below <grammars>`_.
 make_          Specifies how each table should be built, from specified grammar/sources, with rowmaker's help.
 ============  =================================================================================================
 
 
-grammars
---------
-The actual element to use is one of: *keyValueGrammar, cdfHeaderGrammar, directGrammar, dictlistGrammar, freeREGrammar, voTableGrammar, customGrammar, rowsetGrammar, fitsTableGrammar, csvGrammar, nullGrammar, fitsProdGrammar, contextGrammar, columnGrammar, embeddedGrammar, binaryGrammar, pdsGrammar, reGrammar, mySQLDumpGrammar*.
+sources
+-------
+`Element documentation <http://docs.g-vo.org/DaCHS/ref.html#element-sources>`_
+
+
+*grammars*
+----------
+The actual element to use is one of:
+
+* keyValueGrammar
+* cdfHeaderGrammar
+* directGrammar
+* dictlistGrammar
+* freeREGrammar
+* voTableGrammar
+* customGrammar
+* rowsetGrammar
+* fitsTableGrammar
+* csvGrammar
+* nullGrammar
+* fitsProdGrammar
+* contextGrammar
+* columnGrammar
+* embeddedGrammar
+* binaryGrammar
+* pdsGrammar
+* reGrammar
+* mySQLDumpGrammar
+
+
+make
+----
+`Element documentation <http://docs.g-vo.org/DaCHS/ref.html#element-make>`_
 
 
 rowmaker
---------
+........
+`Element documentation <http://docs.g-vo.org/DaCHS/ref.html#element-rowmaker>`_
+
+Specifies how to map grammar keys to table columns.
+
 Responsible for mapping data read by ``"grammar"`` into ``table`` columns, ``rowmaker`` is where you can apply any processing alongside table rows (i.e, across data columns).
 
 The minimal ``rowmaker`` element to declare is:
@@ -206,10 +241,6 @@ After that, further processing can be done:
 * through `var`_ element: declare a new variable into the row in context. This element is processed **before** ``apply`` elements
 * through `apply`_ element: here is where code fragment can be placed to manipulate the ``vars`` as you wish.
 
-
-.. _sources: http://docs.g-vo.org/DaCHS/ref.html#element-sources
-
-.. _make: http://docs.g-vo.org/DaCHS/ref.html#element-make
 
 .. _ignoreOn: http://docs.g-vo.org/DaCHS/ref.html#element-ignoreon
 
@@ -242,8 +273,8 @@ meta         A piece of meta information.
 ===========  ===================================================================================================
 
 
-cores
------
+*cores*
+-------
 Here goes a list of some -- most common -- cores. You can see the whole list of cores available at `DaCHS documentation <http://docs.g-vo.org/DaCHS/ref.html#cores-available>`_.
 
 `adqlCore <http://docs.g-vo.org/DaCHS/ref.html#id341>`_
@@ -281,8 +312,8 @@ Here goes a list of some -- most common -- cores. You can see the whole list of 
   A procedure application that generates metadata for datalink services.
 
 
-renderers
----------
+*renderers*
+-----------
 `form <http://docs.g-vo.org/DaCHS/ref.html#id440>`_
   The "normal" renderer within DaCHS for web-facing services.
 
