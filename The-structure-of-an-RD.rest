@@ -179,13 +179,14 @@ data
 ``data`` element describes how data should be read into database, to build up the defined ``table``(s).
 For such ingestion we will define three (child) elements here inside:
 
-============  =================================================================================================
-keyword        description
-============  =================================================================================================
-sources_       Specifies the source location for data. Can be a filename or path-patterns.
-grammars_      Specifies how to read the source; matches different data formats. `See below <grammars>`_.
-make_          Specifies how each table should be built, from specified grammar/sources, with rowmaker's help.
-============  =================================================================================================
+sources_
+  Specifies where to read data from. Can be a filename or path-patterns.
+
+grammars_
+  Specifies how to read the source(s); matches different data formats.
+
+make_
+  Specifies how each table should be built, from specified grammar/sources.
 
 
 sources
@@ -222,12 +223,13 @@ make
 ----
 `Element documentation <http://docs.g-vo.org/DaCHS/ref.html#element-make>`_
 
+rowmaker_
+  Specifies how to map grammar keys to table columns.
+
 
 rowmaker
 ........
 `Element documentation <http://docs.g-vo.org/DaCHS/ref.html#element-rowmaker>`_
-
-Specifies how to map grammar keys to table columns.
 
 Responsible for mapping data read by ``"grammar"`` into ``table`` columns, ``rowmaker`` is where you can apply any processing alongside table rows (i.e, across data columns).
 
@@ -262,10 +264,10 @@ service
 A ``service`` is a combination of a *core* and one or more *renderers*.
 Services can be published, and they carry the metadata published into the VO.
 
-cores
+cores_
   Are the engines that get and prepare the (stored) data to the available service(s). See cores_ below for the options available.
 
-renderers
+renderers_
   Are the interfaces provided to user/clients to access the data.
 
 
