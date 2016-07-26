@@ -17,3 +17,6 @@ sections
 bullets
     * first level: '*'
     * second level: '-'
+
+`tables <http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html#tables>`_
+
