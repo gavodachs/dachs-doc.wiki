@@ -1,5 +1,5 @@
-Writing rules
-=============
+Writing RSTs
+============
 
 This pages are written in reStructuredText(rst). Since it is a very flexible format, some guidelines apply
 to keep consistency throughout the documents.
@@ -18,5 +18,30 @@ bullets
     * first level: '*'
     * second level: '-'
 
-`tables <http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html#tables>`_
+Reference:
 
+* `tables <http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html#tables>`_
+* `figures <http://docutils.sourceforge.net/docs/ref/rst/directives.html#figure>`_
+
+```
+.. figure:: picture.png
+   :alt: map to buried treasure
+   :scale: 50 %
+   :align: center
+
+   This is the caption of the figure (a simple paragraph).
+
+   The legend consists of all elements after the caption.  In this
+   case, the legend consists of this paragraph and the following
+   table:
+
+   +-----------------------+-----------------------+
+   | Symbol                | Meaning               |
+   +=======================+=======================+
+   | .. image:: tent.png   | Campground            |
+   +-----------------------+-----------------------+
+   | .. image:: waves.png  | Lake                  |
+   +-----------------------+-----------------------+
+   | .. image:: peak.png   | Mountain              |
+   +-----------------------+-----------------------+
+```
