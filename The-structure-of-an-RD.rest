@@ -198,18 +198,18 @@ sources
 ----------
 The actual element to use is one of:
 
+* [fitsTableGrammar](http://docs.g-vo.org/DaCHS/ref.html#element-fitstablegrammar)
+* [fitsProdGrammar](http://docs.g-vo.org/DaCHS/ref.html#element-fitsprodgrammar)
+* [csvGrammar](http://docs.g-vo.org/DaCHS/ref.html#element-csvgrammar)
+* [voTableGrammar](http://docs.g-vo.org/DaCHS/ref.html#element-votablegrammar)
 * keyValueGrammar
 * cdfHeaderGrammar
 * directGrammar
 * dictlistGrammar
 * freeREGrammar
-* voTableGrammar
 * customGrammar
 * rowsetGrammar
-* fitsTableGrammar
-* csvGrammar
-* nullGrammar
-* fitsProdGrammar
+* [nullGrammar](http://docs.g-vo.org/DaCHS/ref.html#element-nullgrammar)
 * contextGrammar
 * columnGrammar
 * embeddedGrammar
